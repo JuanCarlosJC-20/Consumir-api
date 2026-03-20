@@ -12,7 +12,7 @@ function loadData(table, registers, fields){
 
 function loadTable(table, data, fields){
 
-    var register = document.createElement("tr");
+    var register = document.createElement("tr");Ñ
 
     fields.forEach(field => {
         const cell = document.createElement("td");
