@@ -1,12 +1,6 @@
 {
   "products": [
     {
-      "title": "chupame-estepenco",
-      "description": "holamundo",
-      "price": "222",
-      "id": "1"
-    },
-    {
       "id": "3",
       "title": "Powder Canister",
       "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
@@ -11713,148 +11707,27 @@
       "title": "23",
       "description": "23",
       "price": "23"
+    },
+    {
+      "title": "holamundo",
+      "description": "holamundo",
+      "price": "19999",
+      "id": "pJUYqQWttYY"
+    },
+    {
+      "title": "prueba",
+      "description": "sincuerpoi",
+      "price": "2222",
+      "id": "7VfeaffQAeI"
     }
   ],
   "users": [
     {
-      "id": "1",
-      "firstName": "Emily",
-      "lastName": "Johnson",
-      "maidenName": "Smith",
-      "age": 29,
-      "gender": "female",
-      "email": "emily.johnson@x.dummyjson.com",
-      "phone": "+81 965-431-3024",
-      "username": "emilys",
-      "password": "emilyspass",
-      "birthDate": "1996-5-30",
-      "image": "https://dummyjson.com/icon/emilys/128",
-      "bloodGroup": "O-",
-      "height": 193.24,
-      "weight": 63.16,
-      "eyeColor": "Green",
-      "hair": {
-        "color": "Brown",
-        "type": "Curly"
-      },
-      "ip": "42.48.100.32",
-      "address": {
-        "address": "626 Main Street",
-        "city": "Phoenix",
-        "state": "Mississippi",
-        "stateCode": "MS",
-        "postalCode": "29112",
-        "coordinates": {
-          "lat": -77.16213,
-          "lng": -92.084824
-        },
-        "country": "United States"
-      },
-      "macAddress": "47:fa:41:18:ec:eb",
-      "university": "University of Wisconsin--Madison",
-      "bank": {
-        "cardExpire": "05/28",
-        "cardNumber": "3693233511855044",
-        "cardType": "Diners Club International",
-        "currency": "GBP",
-        "iban": "GB74MH2UZLR9TRPHYNU8F8"
-      },
-      "company": {
-        "department": "Engineering",
-        "name": "Dooley, Kozey and Cronin",
-        "title": "Sales Manager",
-        "address": {
-          "address": "263 Tenth Street",
-          "city": "San Francisco",
-          "state": "Wisconsin",
-          "stateCode": "WI",
-          "postalCode": "37657",
-          "coordinates": {
-            "lat": 71.814525,
-            "lng": -161.150263
-          },
-          "country": "United States"
-        }
-      },
-      "ein": "977-175",
-      "ssn": "900-590-289",
-      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.93 Safari/537.36",
-      "crypto": {
-        "coin": "Bitcoin",
-        "wallet": "0xb9fc2fe63b2a6c003f1c324c3bfa53259162181a",
-        "network": "Ethereum (ERC20)"
-      },
-      "role": "admin"
-    },
-    {
-      "id": "2",
-      "firstName": "Michael",
+      "firstName": "Estepenco",
       "lastName": "Williams",
-      "maidenName": "",
-      "age": 36,
-      "gender": "male",
       "email": "michael.williams@x.dummyjson.com",
-      "phone": "+49 258-627-6644",
-      "username": "michaelw",
-      "password": "michaelwpass",
-      "birthDate": "1989-8-10",
-      "image": "https://dummyjson.com/icon/michaelw/128",
-      "bloodGroup": "B+",
-      "height": 186.22,
-      "weight": 76.32,
-      "eyeColor": "Red",
-      "hair": {
-        "color": "Green",
-        "type": "Straight"
-      },
-      "ip": "12.13.116.142",
-      "address": {
-        "address": "385 Fifth Street",
-        "city": "Houston",
-        "state": "Alabama",
-        "stateCode": "AL",
-        "postalCode": "38807",
-        "coordinates": {
-          "lat": 22.815468,
-          "lng": 115.608581
-        },
-        "country": "United States"
-      },
-      "macAddress": "79:15:78:99:60:aa",
-      "university": "Ohio State University",
-      "bank": {
-        "cardExpire": "01/30",
-        "cardNumber": "3530633803003665",
-        "cardType": "JCB",
-        "currency": "USD",
-        "iban": "DE26362283149158045865"
-      },
-      "company": {
-        "department": "Support",
-        "name": "Spinka - Dickinson",
-        "title": "Support Specialist",
-        "address": {
-          "address": "395 Main Street",
-          "city": "Los Angeles",
-          "state": "New Hampshire",
-          "stateCode": "NH",
-          "postalCode": "73442",
-          "coordinates": {
-            "lat": 79.098326,
-            "lng": -119.624845
-          },
-          "country": "United States"
-        }
-      },
-      "ein": "912-602",
-      "ssn": "108-953-962",
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Edge/97.0.1072.76 Safari/537.36",
-      "crypto": {
-        "coin": "Bitcoin",
-        "wallet": "0xb9fc2fe63b2a6c003f1c324c3bfa53259162181a",
-        "network": "Ethereum (ERC20)"
-      },
-      "role": "admin"
+      "age": "23",
+      "id": "2"
     },
     {
       "id": "3",
@@ -26275,6 +26148,34 @@
         "network": "Ethereum (ERC20)"
       },
       "role": "user"
+    },
+    {
+      "name": "pepito",
+      "lastname": "perez",
+      "email": "sadasdsad",
+      "age": "22",
+      "id": "KkXU9e2H0Bk"
+    },
+    {
+      "name": "sadsadsa",
+      "lastname": "asdasdsadsad",
+      "email": "sadasdsadsa",
+      "age": "33",
+      "id": "DszOnIZHj6c"
+    },
+    {
+      "name": "pureba",
+      "lastname": "asdasdd",
+      "email": "asdasdasd",
+      "age": "22",
+      "id": "K4EyM3EGRz0"
+    },
+    {
+      "firstName": "pureba",
+      "lastName": "dosseunfda",
+      "email": "email@mgmasd",
+      "age": "33",
+      "id": "p7hAfwgWIws"
     }
   ],
   "posts": [
@@ -30258,56 +30159,6 @@
   ],
   "carts": [
     {
-      "id": "1",
-      "products": [
-        {
-          "id": 168,
-          "title": "Charger SXT RWD",
-          "price": 32999.99,
-          "quantity": 3,
-          "total": 98999.97,
-          "discountPercentage": 13.39,
-          "discountedTotal": 85743.87,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/vehicle/Charger%20SXT%20RWD/thumbnail.png"
-        },
-        {
-          "id": 78,
-          "title": "Apple MacBook Pro 14 Inch Space Grey",
-          "price": 1999.99,
-          "quantity": 2,
-          "total": 3999.98,
-          "discountPercentage": 18.52,
-          "discountedTotal": 3259.18,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/laptops/Apple%20MacBook%20Pro%2014%20Inch%20Space%20Grey/thumbnail.png"
-        },
-        {
-          "id": 183,
-          "title": "Green Oval Earring",
-          "price": 24.99,
-          "quantity": 5,
-          "total": 124.94999999999999,
-          "discountPercentage": 6.28,
-          "discountedTotal": 117.1,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/womens-jewellery/Green%20Oval%20Earring/thumbnail.png"
-        },
-        {
-          "id": 100,
-          "title": "Apple Airpods",
-          "price": 129.99,
-          "quantity": 5,
-          "total": 649.95,
-          "discountPercentage": 12.84,
-          "discountedTotal": 566.5,
-          "thumbnail": "https://cdn.dummyjson.com/products/images/mobile-accessories/Apple%20Airpods/thumbnail.png"
-        }
-      ],
-      "total": 103774.85,
-      "discountedTotal": 89686.65,
-      "userId": 33,
-      "totalProducts": 4,
-      "totalQuantity": 15
-    },
-    {
       "id": "2",
       "products": [
         {
@@ -32736,6 +32587,11 @@
       "userId": 52,
       "totalProducts": 2,
       "totalQuantity": 2
+    },
+    {
+      "userId": "2",
+      "date": "2026-03-20",
+      "id": "yBsBSTKduHc"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

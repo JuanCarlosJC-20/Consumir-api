@@ -54,7 +54,9 @@ async function getProductbyId(){
 
 //eliminar un producto por id
 async function deleteProducto(){
+
   const id = document.getElementById("id-producto").value;
+  
   var products = await queue(urlProducts+"/"+id, deletes);
   alert("Producto eliminado con exito");
 }
